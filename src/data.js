@@ -98,6 +98,6 @@ export const projects = [
       "A Java console application integrated with JDBC and a SQL database for book tracking and member management, with optimised CRUD queries.",
     stack: ["Java", "JDBC", "SQL", "OOP"],
     type: "github",
-    url: "https://github.com/iswarya-s",
+    url: "https://github.com/ISWARYA107/java_course",
   },
 ];
